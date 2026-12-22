@@ -52,6 +52,7 @@ Sou **Jhonathan Henrique**, de Guarabira, PB 🇧🇷. Sou bacharel em Engenhari
 <p align="center">
   <a href="https://www.instagram.com/Jhonathan.HenriqueX"><img src="assets/badges/instagram.svg" alt="Instagram" height="30"></a>
   <a href="https://www.youtube.com/@jhonathanEngineer"><img src="assets/badges/youtube.svg" alt="YouTube" height="30"></a>
+  <a href="https://www.linkedin.com/in/jhonathan-engineer/"><img src="assets/badges/linkedin.svg" alt="LinkedIn" height="30"></a>
 </p>
 
 <p align="center">
