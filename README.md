@@ -1,70 +1,59 @@
-<img align="center" style="margin-bottom:10px" width=100% src="https://capsule-render.vercel.app/api?type=waving&color=8F0D87&height=120" />
-&nbsp;&nbsp;&nbsp;
+<p align="center">
+  <img src="assets/banner-top.png" alt="Jhonathan Henrique. Android, Kotlin, Jetpack Compose e Roblox. Guarabira, PB, Brasil" width="100%">
+</p>
 
-<p align="center">I ❤️ solving big challenges using technology.
+<h2 align="center">About Me</h2>
 
-From front-end development to mobile development, I am passionate about discovering new things and using them to create high-quality solutions. Today, I am a junior-level full-stack developer focused on web and mobile development.</p>&nbsp;
+Sou **Jhonathan Henrique**, de Guarabira, PB 🇧🇷. Sou bacharel em Engenharia de Software e desenvolvo apps Android nativos. Nos projetos criativos e de games, assino como **JohnZorD**.
 
-<div  align="center" style="margin-bottom:100px">
-<img width=40% align="center"  src="https://github-readme-streak-stats.herokuapp.com?user=Jhonathan-Henrique&theme=radical&card_width=500)](https://git.io/streak-stats)" />
-<img width=29% align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jhonathan-Henrique&layout=compact&theme=radical" />
- </div>
- 
- &nbsp;
- &nbsp;
+- 📱 **Android:** Kotlin, Jetpack Compose, Firebase (Auth e Firestore) e testes via ADB
+- 🚀 **Construindo agora:** [GuaraFood](https://github.com/Jhonathan-Henrique/Plataforma-GuaraFood-APP), app de delivery para Guarabira
+- 🎮 **Games:** RPG e sistemas de jogo no Roblox Studio
+- 📡 **Telecom:** fibra óptica, FTTH e PON (curso Be Telecom, em andamento)
+- 📚 **Estudando:** redes de computadores e preparação para concursos, como o do BNB
+- 🎥 **YouTube:** falo de tecnologia no canal [@jhonathanEngineer](https://www.youtube.com/@jhonathanEngineer)
 
+<h2 align="center">Languages and activity</h2>
 
-## My Skills
+<p align="center">
+  <img src="assets/stats.svg" alt="Radar e porcentagem de linguagens, repositórios, commits no último ano, pull requests e estrelas recebidas" width="100%">
+</p>
 
-#### Main Stack:
+<h2 align="center">Projects</h2>
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)&nbsp;
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)&nbsp;
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)&nbsp;
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)&nbsp;
-![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white)&nbsp;
+<p align="center">
+  <img src="assets/mobile-showcase.png" alt="Telas reais dos apps GuaraFood e Corpo Livre Fitness em três celulares" width="92%">
+</p>
 
-<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" min-width="400px" max-width="400px" width="400px" align="right" alt="Computador iuriCode">
+| Projeto | O que é | Tecnologias |
+| :-- | :-- | :-- |
+| **[GuaraFood](https://github.com/Jhonathan-Henrique/Plataforma-GuaraFood-APP)** | App de delivery para cliente e lojista: cardápio, sacola, pedidos e financeiro. Em desenvolvimento, com pagamento simulado. | Kotlin, Jetpack Compose, Firebase, TypeScript |
+| **[Corpo Livre Fitness](https://github.com/Jhonathan-Henrique/corpo-livre-fitness-android)** | App de academia para aluno e treinador: treinos, dieta, evolução, mensalidades e chat. | Kotlin, Jetpack Compose, Firebase |
+| **RPG no Roblox** | Projetos e sistemas de jogo assinados como JohnZorD. Ainda sem repositório público. | Roblox Studio, Luau |
 
-#### Secondary Stack:
+<h2 align="center">Education and certificates</h2>
 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)&nbsp;
+🎓 **Bacharelado em Engenharia de Software**, Unopar (concluído em 2024)<br>
+📱 **Curso de Kotlin**, EBAC<br>
+📡 **Fibra Óptica, FTTH e PON**, Be Telecom (em andamento)
 
+| Área | Certificados | Carga horária |
+| :-- | :-- | --: |
+| **Front-end** | HTML e CSS, 16 cursos (DevMedia), HTML5 e CSS3, Flexbox, arquitetura CSS e layouts responsivos (Alura) | 179h |
+| **JavaScript** | Lógica de programação, jogos e linguagem (Alura) | 42h |
+| **Mobile e Java** | Dart e orientação a objetos, Java JRE e JDK (Alura), introdução ao Kotlin (DIO) | 31h |
+| **Python** | Python para Data Science (Alura), introdução à programação (DIO) | 18h |
+| **Git e Linux** | Git e GitHub (Alura e DIO), terminal Linux (Alura) | 15h |
+| **Agilidade** | Business agility, gestão ágil e equipes ágeis (Alura) | 24h |
+| **Segurança do trabalho** | NR-10 Básico (40h) e NR-35 (8h), concluídos em 2026 | 48h |
 
-#### Studying in this moment:
+<h2 align="center">Contacts</h2>
 
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)&nbsp;
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)&nbsp;
+<p align="center">
+  <a href="https://www.instagram.com/Jhonathan.HenriqueX"><img src="assets/badges/instagram.svg" alt="Instagram" height="30"></a>
+  <a href="https://www.youtube.com/@jhonathanEngineer"><img src="assets/badges/youtube.svg" alt="YouTube" height="30"></a>
+</p>
 
-
-#### Databases:
-
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-
-#### Workstation Tools:
-
-![VScode](https://img.shields.io/badge/vscode-4285F4?style=for-the-badge&logo=vscode&logoColor=white)&nbsp;
-![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)&nbsp;
-![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)&nbsp;
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)&nbsp;
-
-&nbsp;
-&nbsp;
-
-## Contacts:
-
-<div> 
-<a href="https://www.instagram.com/Jhonathan.Engineer" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white">
-</a>
-<a href = "mailto:contato.Jhonathan.Engineer@gmail.com"> <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="https://www.linkedin.com/in/jhonathan-engineer" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"  target="_blank"></a>
- <a href="https://www.youtube.com/channel/UCjBWoNkibMUZHvoyBLlIAyA" target="_blank"> <img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white" target="_blank"></a>
-</div>&nbsp;&nbsp;
-
- 
-
-  
-  
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=8F0D87&height=120&section=footer"/>
+<p align="center">
+  <img src="assets/banner-bottom.png" alt="Arte pontilhada com um cubo de blocos iluminado e a assinatura JohnZorD" width="100%">
+</p>

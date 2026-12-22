@@ -1,0 +1,75 @@
+{
+  "user": "Jhonathan-Henrique",
+  "updatedAt": "2026-12-22T19:14:01.485Z",
+  "metrics": {
+    "repositories": 31,
+    "commitsLastYear": 9,
+    "pullRequests": 0,
+    "stars": 1
+  },
+  "ignoredLanguages": [
+    "Jupyter Notebook"
+  ],
+  "languages": [
+    {
+      "name": "Kotlin",
+      "bytes": 919439,
+      "percent": 53.53852263470097
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 355470,
+      "percent": 20.69885945773146
+    },
+    {
+      "name": "HTML",
+      "bytes": 164917,
+      "percent": 9.603043309395163
+    },
+    {
+      "name": "CSS",
+      "bytes": 157253,
+      "percent": 9.156772009752286
+    },
+    {
+      "name": "TypeScript",
+      "bytes": 68053,
+      "percent": 3.9626958187104364
+    },
+    {
+      "name": "Python",
+      "bytes": 17566,
+      "percent": 1.0228603404914924
+    },
+    {
+      "name": "SCSS",
+      "bytes": 9819,
+      "percent": 0.571755987890582
+    },
+    {
+      "name": "Java",
+      "bytes": 9802,
+      "percent": 0.5707660854774911
+    },
+    {
+      "name": "Dart",
+      "bytes": 6293,
+      "percent": 0.36643858150477976
+    },
+    {
+      "name": "Less",
+      "bytes": 3888,
+      "percent": 0.22639650482926804
+    },
+    {
+      "name": "PowerShell",
+      "bytes": 3679,
+      "percent": 0.21422652810362064
+    },
+    {
+      "name": "Swift",
+      "bytes": 1162,
+      "percent": 0.06766274141245099
+    }
+  ]
+}

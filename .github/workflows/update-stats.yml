@@ -1,0 +1,44 @@
+name: Atualizar estatísticas do perfil
+
+on:
+  schedule:
+    - cron: "17 9 * * *" # todo dia às 06:17 (horário da Paraíba)
+  workflow_dispatch: # botão "Run workflow" na aba Actions
+  push:
+    branches: [main]
+    paths:
+      - "scripts/update-stats.mjs"
+      - ".github/workflows/update-stats.yml"
+
+permissions:
+  contents: write # necessário para salvar os arquivos gerados em assets/
+
+concurrency:
+  group: update-stats
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Gerar SVG e JSON
+        run: node scripts/update-stats.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }} # criado pelo próprio GitHub
+
+      - name: Salvar se houver mudança
+        run: |
+          git add assets/stats.svg assets/stats.json
+          if git diff --cached --quiet; then
+            echo "Nada mudou."
+            exit 0
+          fi
+          # Commit em nome do bot, para não inflar a sua contagem de commits.
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: atualiza estatísticas do perfil"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="548" viewBox="0 0 920 548" role="img" aria-labelledby="title desc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans', Helvetica, Arial, sans-serif">
+<title id="title">Linguagens e atividade de Jhonathan-Henrique no GitHub</title>
+<desc id="desc">Linguagens: Kotlin 53,5%, JavaScript 20,7%, HTML 9,6%, CSS 9,2%, TypeScript 4,0%, Outras 3,0%. Repositórios: 31. Commits no último ano: 9. Pull requests: 0. Estrelas recebidas: 1. Atualizado em 22/12/2026.</desc>
+<rect width="920" height="548" rx="10" fill="#010409"/>
+<rect x="12" y="12" width="442" height="404" rx="8" fill="#0b0d12" stroke="#c9d1d9" stroke-width="1.5"/>
+<text x="36" y="48" font-size="16" fill="#1fe0a5" text-anchor="start" font-weight="600">Radar de linguagens</text>
+<polygon points="233,190.5 263,212.3 251.5,247.5 214.5,247.5 203,212.3" fill="none" stroke="#2b323b"/>
+<polygon points="233,159 292.9,202.5 270,273 196,273 173.1,202.5" fill="none" stroke="#2b323b"/>
+<polygon points="233,127.5 322.9,192.8 288.5,298.5 177.5,298.5 143.1,192.8" fill="none" stroke="#2b323b"/>
+<polygon points="233,96 352.8,183.1 307.1,323.9 158.9,323.9 113.2,183.1" fill="none" stroke="#2b323b"/>
+<line x1="233" y1="222" x2="233" y2="96" stroke="#2b323b"/>
+<line x1="233" y1="222" x2="352.8" y2="183.1" stroke="#2b323b"/>
+<line x1="233" y1="222" x2="307.1" y2="323.9" stroke="#2b323b"/>
+<line x1="233" y1="222" x2="158.9" y2="323.9" stroke="#2b323b"/>
+<line x1="233" y1="222" x2="113.2" y2="183.1" stroke="#2b323b"/>
+<polygon points="233,96 307.5,197.8 264.4,265.2 202.4,264.2 200.4,211.4" fill="#1fe0a5" fill-opacity="0.28" stroke="#1fe0a5" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="233" cy="96" r="4.5" fill="#1fe0a5" stroke="#0b0d12" stroke-width="2"/>
+<text x="233" y="82" font-size="14" fill="#f0f3f6" text-anchor="middle" font-weight="400">Kotlin</text>
+<circle cx="307.5" cy="197.8" r="4.5" fill="#1fe0a5" stroke="#0b0d12" stroke-width="2"/>
+<text x="366.1" y="183.7" font-size="14" fill="#f0f3f6" text-anchor="start" font-weight="400">JavaScript</text>
+<circle cx="264.4" cy="265.2" r="4.5" fill="#1fe0a5" stroke="#0b0d12" stroke-width="2"/>
+<text x="315.3" y="347.3" font-size="14" fill="#f0f3f6" text-anchor="start" font-weight="400">HTML</text>
+<circle cx="202.4" cy="264.2" r="4.5" fill="#1fe0a5" stroke="#0b0d12" stroke-width="2"/>
+<text x="150.7" y="347.3" font-size="14" fill="#f0f3f6" text-anchor="end" font-weight="400">CSS</text>
+<circle cx="200.4" cy="211.4" r="4.5" fill="#1fe0a5" stroke="#0b0d12" stroke-width="2"/>
+<text x="99.9" y="183.7" font-size="14" fill="#f0f3f6" text-anchor="end" font-weight="400">TypeScript</text>
+<text x="36" y="396" font-size="12.5" fill="#9aa4af" text-anchor="start" font-weight="400">Proporção de código por linguagem, escala raiz quadrada</text>
+<rect x="466" y="12" width="442" height="404" rx="8" fill="#0b0d12" stroke="#c9d1d9" stroke-width="1.5"/>
+<text x="490" y="48" font-size="16" fill="#1fe0a5" text-anchor="start" font-weight="600">Principais linguagens</text>
+<clipPath id="stack"><rect x="490" y="66" width="394" height="9" rx="4.5"/></clipPath><g clip-path="url(#stack)">
+<rect x="490" y="66" width="205.6" height="9" fill="#9887ef"/>
+<rect x="697.6" y="66" width="79.5" height="9" fill="#d28e05"/>
+<rect x="779.1" y="66" width="36.9" height="9" fill="#e24d8b"/>
+<rect x="817.9" y="66" width="35.2" height="9" fill="#338ced"/>
+<rect x="855.1" y="66" width="15.2" height="9" fill="#00a888"/>
+<rect x="872.3" y="66" width="11.7" height="9" fill="#6e7681"/>
+</g>
+<circle cx="496" cy="99" r="6" fill="#9887ef"/>
+<text x="512" y="104" font-size="15" fill="#f0f3f6" text-anchor="start" font-weight="400">Kotlin</text>
+<text x="884" y="104" font-size="15" fill="#1fe0a5" text-anchor="end" font-weight="600">53,5%</text>
+<rect x="490" y="113" width="394" height="4" rx="2" fill="#2b323b"/>
+<rect x="490" y="113" width="210.9" height="4" rx="2" fill="#9887ef"/>
+<circle cx="496" cy="143.3" r="6" fill="#d28e05"/>
+<text x="512" y="148.3" font-size="15" fill="#f0f3f6" text-anchor="start" font-weight="400">JavaScript</text>
+<text x="884" y="148.3" font-size="15" fill="#1fe0a5" text-anchor="end" font-weight="600">20,7%</text>
+<rect x="490" y="157.3" width="394" height="4" rx="2" fill="#2b323b"/>
+<rect x="490" y="157.3" width="81.6" height="4" rx="2" fill="#d28e05"/>
+<circle cx="496" cy="187.7" r="6" fill="#e24d8b"/>
+<text x="512" y="192.7" font-size="15" fill="#f0f3f6" text-anchor="start" font-weight="400">HTML</text>
+<text x="884" y="192.7" font-size="15" fill="#1fe0a5" text-anchor="end" font-weight="600">9,6%</text>
+<rect x="490" y="201.7" width="394" height="4" rx="2" fill="#2b323b"/>
+<rect x="490" y="201.7" width="37.8" height="4" rx="2" fill="#e24d8b"/>
+<circle cx="496" cy="232" r="6" fill="#338ced"/>
+<text x="512" y="237" font-size="15" fill="#f0f3f6" text-anchor="start" font-weight="400">CSS</text>
+<text x="884" y="237" font-size="15" fill="#1fe0a5" text-anchor="end" font-weight="600">9,2%</text>
+<rect x="490" y="246" width="394" height="4" rx="2" fill="#2b323b"/>
+<rect x="490" y="246" width="36.1" height="4" rx="2" fill="#338ced"/>
+<circle cx="496" cy="276.3" r="6" fill="#00a888"/>
+<text x="512" y="281.3" font-size="15" fill="#f0f3f6" text-anchor="start" font-weight="400">TypeScript</text>
+<text x="884" y="281.3" font-size="15" fill="#1fe0a5" text-anchor="end" font-weight="600">4,0%</text>
+<rect x="490" y="290.3" width="394" height="4" rx="2" fill="#2b323b"/>
+<rect x="490" y="290.3" width="15.6" height="4" rx="2" fill="#00a888"/>
+<circle cx="496" cy="320.7" r="6" fill="#6e7681"/>
+<text x="512" y="325.7" font-size="15" fill="#f0f3f6" text-anchor="start" font-weight="400">Outras</text>
+<text x="884" y="325.7" font-size="15" fill="#1fe0a5" text-anchor="end" font-weight="600">3,0%</text>
+<rect x="490" y="334.7" width="394" height="4" rx="2" fill="#2b323b"/>
+<rect x="490" y="334.7" width="12" height="4" rx="2" fill="#6e7681"/>
+<text x="490" y="396" font-size="12.5" fill="#9aa4af" text-anchor="start" font-weight="400">Atualizado em 22/12/2026 · sem notebooks Jupyter</text>
+<rect x="12" y="428" width="896" height="108" rx="8" fill="#0b0d12" stroke="#c9d1d9" stroke-width="1.5"/>
+<text x="36" y="470" font-size="14" fill="#f0f3f6" text-anchor="start" font-weight="400">Repositórios</text>
+<text x="36" y="506" font-size="28" fill="#1fe0a5" text-anchor="start" font-weight="600">31</text>
+<line x1="236" y1="448" x2="236" y2="516" stroke="#2b323b"/>
+<text x="260" y="470" font-size="14" fill="#f0f3f6" text-anchor="start" font-weight="400">Commits no último ano</text>
+<text x="260" y="506" font-size="28" fill="#1fe0a5" text-anchor="start" font-weight="600">9</text>
+<line x1="460" y1="448" x2="460" y2="516" stroke="#2b323b"/>
+<text x="484" y="470" font-size="14" fill="#f0f3f6" text-anchor="start" font-weight="400">Pull requests</text>
+<text x="484" y="506" font-size="28" fill="#1fe0a5" text-anchor="start" font-weight="600">0</text>
+<line x1="684" y1="448" x2="684" y2="516" stroke="#2b323b"/>
+<text x="708" y="470" font-size="14" fill="#f0f3f6" text-anchor="start" font-weight="400">Estrelas recebidas</text>
+<text x="708" y="506" font-size="28" fill="#1fe0a5" text-anchor="start" font-weight="600">1</text>
+</svg>
