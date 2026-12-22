@@ -1,9 +1,9 @@
 {
   "user": "Jhonathan-Henrique",
-  "updatedAt": "2026-12-22T19:15:24.204Z",
+  "updatedAt": "2026-12-22T19:25:40.893Z",
   "metrics": {
-    "repositories": 31,
-    "commitsLastYear": 10,
+    "repositories": 29,
+    "commitsLastYear": 13,
     "pullRequests": 0,
     "stars": 1
   },
@@ -14,62 +14,62 @@
     {
       "name": "Kotlin",
       "bytes": 919439,
-      "percent": 53.53852263470097
+      "percent": 53.68331689738304
     },
     {
       "name": "JavaScript",
       "bytes": 355470,
-      "percent": 20.69885945773146
+      "percent": 20.754839263412524
     },
     {
       "name": "HTML",
       "bytes": 164917,
-      "percent": 9.603043309395163
+      "percent": 9.629014619529645
     },
     {
       "name": "CSS",
       "bytes": 157253,
-      "percent": 9.156772009752286
+      "percent": 9.181536384756546
     },
     {
       "name": "TypeScript",
       "bytes": 68053,
-      "percent": 3.9626958187104364
+      "percent": 3.973412879829557
     },
     {
       "name": "Python",
-      "bytes": 17566,
-      "percent": 1.0228603404914924
+      "bytes": 12934,
+      "percent": 0.7551779082144136
     },
     {
       "name": "SCSS",
       "bytes": 9819,
-      "percent": 0.571755987890582
+      "percent": 0.5733022947856291
     },
     {
       "name": "Java",
       "bytes": 9802,
-      "percent": 0.5707660854774911
+      "percent": 0.572309715193883
     },
     {
       "name": "Dart",
       "bytes": 6293,
-      "percent": 0.36643858150477976
+      "percent": 0.3674296100505106
     },
     {
       "name": "Less",
       "bytes": 3888,
-      "percent": 0.22639650482926804
+      "percent": 0.22700879133583113
     },
     {
       "name": "PowerShell",
       "bytes": 3679,
-      "percent": 0.21422652810362064
+      "percent": 0.21480590106083405
     },
     {
       "name": "Swift",
       "bytes": 1162,
-      "percent": 0.06766274141245099
+      "percent": 0.06784573444759151
     }
   ]
 }
