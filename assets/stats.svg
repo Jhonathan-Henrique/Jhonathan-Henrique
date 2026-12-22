@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="548" viewBox="0 0 920 548" role="img" aria-labelledby="title desc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans', Helvetica, Arial, sans-serif">
 <title id="title">Linguagens e atividade de Jhonathan-Henrique no GitHub</title>
-<desc id="desc">Linguagens: Kotlin 53,5%, JavaScript 20,7%, HTML 9,6%, CSS 9,2%, TypeScript 4,0%, Outras 3,0%. Repositórios: 31. Commits no último ano: 9. Pull requests: 0. Estrelas recebidas: 1. Atualizado em 22/12/2026.</desc>
+<desc id="desc">Linguagens: Kotlin 53,5%, JavaScript 20,7%, HTML 9,6%, CSS 9,2%, TypeScript 4,0%, Outras 3,0%. Repositórios: 31. Commits no último ano: 10. Pull requests: 0. Estrelas recebidas: 1. Atualizado em 22/12/2026.</desc>
 <rect width="920" height="548" rx="10" fill="#010409"/>
 <rect x="12" y="12" width="442" height="404" rx="8" fill="#0b0d12" stroke="#c9d1d9" stroke-width="1.5"/>
 <text x="36" y="48" font-size="16" fill="#1fe0a5" text-anchor="start" font-weight="600">Radar de linguagens</text>
@@ -71,7 +71,7 @@
 <text x="36" y="506" font-size="28" fill="#1fe0a5" text-anchor="start" font-weight="600">31</text>
 <line x1="236" y1="448" x2="236" y2="516" stroke="#2b323b"/>
 <text x="260" y="470" font-size="14" fill="#f0f3f6" text-anchor="start" font-weight="400">Commits no último ano</text>
-<text x="260" y="506" font-size="28" fill="#1fe0a5" text-anchor="start" font-weight="600">9</text>
+<text x="260" y="506" font-size="28" fill="#1fe0a5" text-anchor="start" font-weight="600">10</text>
 <line x1="460" y1="448" x2="460" y2="516" stroke="#2b323b"/>
 <text x="484" y="470" font-size="14" fill="#f0f3f6" text-anchor="start" font-weight="400">Pull requests</text>
 <text x="484" y="506" font-size="28" fill="#1fe0a5" text-anchor="start" font-weight="600">0</text>
