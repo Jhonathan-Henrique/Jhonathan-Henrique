@@ -11,6 +11,7 @@ Sou **Jhonathan Henrique**, de Guarabira, PB 🇧🇷. Sou bacharel em Engenhari
 - 🎮 **Games:** RPG e sistemas de jogo no Roblox Studio
 - 📡 **Telecom:** fibra óptica, FTTH e PON (curso Be Telecom, em andamento)
 - 📚 **Estudando:** redes de computadores e preparação para concursos, como o do BNB
+- 🌐 **Portfólio:** [jhonathan-henrique.github.io/jhonathan-portfolio](https://jhonathan-henrique.github.io/jhonathan-portfolio/)
 - 🎥 **YouTube:** falo de tecnologia no canal [@jhonathanEngineer](https://www.youtube.com/@jhonathanEngineer)
 
 <h2 align="center">Languages and activity</h2>
@@ -50,6 +51,7 @@ Sou **Jhonathan Henrique**, de Guarabira, PB 🇧🇷. Sou bacharel em Engenhari
 <h2 align="center">Contacts</h2>
 
 <p align="center">
+  <a href="https://jhonathan-henrique.github.io/jhonathan-portfolio/"><img src="assets/badges/portfolio.svg" alt="Portfólio" height="30"></a>
   <a href="https://www.instagram.com/Jhonathan.HenriqueX"><img src="assets/badges/instagram.svg" alt="Instagram" height="30"></a>
   <a href="https://www.youtube.com/@jhonathanEngineer"><img src="assets/badges/youtube.svg" alt="YouTube" height="30"></a>
   <a href="https://www.linkedin.com/in/jhonathan-engineer/"><img src="assets/badges/linkedin.svg" alt="LinkedIn" height="30"></a>
