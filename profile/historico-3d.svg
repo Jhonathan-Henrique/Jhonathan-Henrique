@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-labelledby="t">
-<title id="t">Contribuições por mês em 3D. 98 no mês mais ativo (nov/2024), 13 meses com atividade, 4,0 por dia ativo, em média, sexta dia da semana mais produtivo</title>
+<title id="t">Contribuições por mês em 3D. 98 no mês mais ativo (nov/2024), 13 meses com atividade, 3,9 por dia ativo, em média, sexta dia da semana mais produtivo</title>
 <style>
   text { font-family: 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; }
   .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace; }
@@ -48,7 +48,7 @@
 <g><title>mar/2025: 32</title><polygon points="196,186.6 215.5,203 215.5,236.4 196,220" fill="#0f276c"/><polygon points="215.5,203 246.7,197.1 246.7,230.5 215.5,236.4" fill="#15389c"/><polygon points="196,186.6 227.2,180.7 246.7,197.1 215.5,203" fill="#1D4ED8"/></g>
 <g><title>fev/2025: 16</title><polygon points="156,207.8 175.5,224.2 175.5,243.9 156,227.5" fill="#061e3c"/><polygon points="175.5,224.2 206.7,218.3 206.7,238 175.5,243.9" fill="#082a56"/><polygon points="156,207.8 187.2,201.9 206.7,218.3 175.5,224.2" fill="#0B3B78"/></g>
 <g><title>jan/2025: 5</title><polygon points="116,224.7 135.5,241.1 135.5,251.4 116,235" fill="#061e3c"/><polygon points="135.5,241.1 166.7,235.2 166.7,245.5 135.5,251.4" fill="#082a56"/><polygon points="116,224.7 147.2,218.9 166.7,235.2 135.5,241.1" fill="#0B3B78"/></g>
-<g><title>dez/2026: 18</title><polygon points="581,152.1 600.5,168.5 600.5,189.9 581,173.5" fill="#061e3c"/><polygon points="600.5,168.5 631.7,162.6 631.7,184 600.5,189.9" fill="#082a56"/><polygon points="581,152.1 612.2,146.2 631.7,162.6 600.5,168.5" fill="#0B3B78"/></g>
+<g><title>dez/2026: 19</title><polygon points="581,151.2 600.5,167.6 600.5,189.9 581,173.5" fill="#061e3c"/><polygon points="600.5,167.6 631.7,161.7 631.7,184 600.5,189.9" fill="#082a56"/><polygon points="581,151.2 612.2,145.4 631.7,161.7 600.5,167.6" fill="#0B3B78"/></g>
 <g><title>nov/2026: 5</title><polygon points="541,170.7 560.5,187.1 560.5,197.4 541,181" fill="#061e3c"/><polygon points="560.5,187.1 591.7,181.2 591.7,191.5 560.5,197.4" fill="#082a56"/><polygon points="541,170.7 572.2,164.9 591.7,181.2 560.5,187.1" fill="#0B3B78"/></g>
 <g><title>out/2026: 0</title><polygon points="501,186.5 520.5,202.9 520.5,204.9 501,188.5" fill="#0b0e14"/><polygon points="520.5,202.9 551.7,197 551.7,199 520.5,204.9" fill="#10141d"/><polygon points="501,186.5 532.2,180.7 551.7,197 520.5,202.9" fill="#161C28"/></g>
 <g><title>set/2026: 0</title><polygon points="461,194 480.5,210.4 480.5,212.4 461,196" fill="#0b0e14"/><polygon points="480.5,210.4 511.7,204.5 511.7,206.5 480.5,212.4" fill="#10141d"/><polygon points="461,194 492.2,188.2 511.7,204.5 480.5,210.4" fill="#161C28"/></g>
@@ -64,6 +64,6 @@
 <rect x="666" y="66" width="1" height="190" fill="#D7E2EA" fill-opacity="0.12"/>
 <text x="690" y="92" font-size="24" font-weight="700" fill="url(#numero)" text-anchor="start" >98</text><text x="690" y="111" font-size="12.5" font-weight="400" fill="#8B98A8" text-anchor="start" >no mês mais ativo (nov/2024)</text>
 <text x="690" y="144" font-size="24" font-weight="700" fill="url(#numero)" text-anchor="start" >13</text><text x="690" y="163" font-size="12.5" font-weight="400" fill="#8B98A8" text-anchor="start" >meses com atividade</text>
-<text x="690" y="196" font-size="24" font-weight="700" fill="url(#numero)" text-anchor="start" >4,0</text><text x="690" y="215" font-size="12.5" font-weight="400" fill="#8B98A8" text-anchor="start" >por dia ativo, em média</text>
+<text x="690" y="196" font-size="24" font-weight="700" fill="url(#numero)" text-anchor="start" >3,9</text><text x="690" y="215" font-size="12.5" font-weight="400" fill="#8B98A8" text-anchor="start" >por dia ativo, em média</text>
 <text x="690" y="248" font-size="24" font-weight="700" fill="url(#numero)" text-anchor="start" >sexta</text><text x="690" y="267" font-size="12.5" font-weight="400" fill="#8B98A8" text-anchor="start" >dia da semana mais produtivo</text>
 </svg>
