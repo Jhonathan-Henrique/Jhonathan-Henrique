@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="90" viewBox="0 0 880 90" role="img" aria-labelledby="t">
+<title id="t">Obrigado pela visita</title>
+<style>
+  text { font-family: 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace; }
+  .passa { animation: passa 6s ease-in-out infinite alternate; }
+  @keyframes passa { to { transform: translateX(700px); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs>
+  <linearGradient id="linha" x1="0" x2="1"><stop offset="0" stop-color="#1D4ED8"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+  <linearGradient id="numero" x1="0" x2="1"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+</defs>
+<defs><linearGradient id="brilho" x1="0" x2="1"><stop offset="0" stop-color="#38BDF8" stop-opacity="0"/><stop offset=".5" stop-color="#38BDF8"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></linearGradient></defs>
+<rect y="20" width="880" height="1" fill="#D7E2EA" fill-opacity="0.14"/>
+<rect class="passa" y="19.5" width="180" height="2" fill="url(#brilho)"/>
+<text x="440" y="60" font-size="15" fill="#8B98A8" text-anchor="middle">Obrigado pela visita <tspan fill="#38BDF8">·</tspan> bora criar alguma coisa juntos</text>
+</svg>

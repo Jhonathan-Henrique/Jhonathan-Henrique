@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="250" viewBox="0 0 880 250" role="img" aria-labelledby="t">
+<title id="t">Jhonathan Henrique, Engenheiro de Software. Apps Android, sites, automações e dados.</title>
+<style>
+  text { font-family: 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace; }
+  .luz-a { animation: vai 14s ease-in-out infinite alternate; }
+  .luz-b { animation: vem 18s ease-in-out infinite alternate; }
+  .traco { transform-box: fill-box; transform-origin: 0 50%; animation: cresce 1.4s cubic-bezier(.2,.8,.2,1) both .2s; }
+  .sobe { animation: sobe .8s ease-out both; }
+  .cursor { animation: pisca 1.1s steps(1) infinite; }
+  @keyframes vai { to { transform: translate(80px, 30px); } }
+  @keyframes vem { to { transform: translate(-110px, -20px); } }
+  @keyframes cresce { from { transform: scaleX(0); } }
+  @keyframes sobe { from { opacity: 0; transform: translateY(8px); } }
+  @keyframes pisca { 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs>
+  <linearGradient id="linha" x1="0" x2="1"><stop offset="0" stop-color="#1D4ED8"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+  <linearGradient id="numero" x1="0" x2="1"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+</defs>
+<defs>
+  <clipPath id="quadro"><rect width="880" height="250" rx="18"/></clipPath>
+  <filter id="nevoa" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="48"/></filter>
+  <pattern id="grade" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#D7E2EA" stroke-opacity="0.05"/></pattern>
+</defs>
+<g clip-path="url(#quadro)">
+  <rect width="880" height="250" fill="#0C0C0C"/>
+  <rect width="880" height="250" fill="url(#grade)"/>
+  <g filter="url(#nevoa)">
+    <circle class="luz-a" cx="640" cy="40" r="120" fill="#1D4ED8" opacity="0.55"/>
+    <circle class="luz-b" cx="820" cy="220" r="110" fill="#38BDF8" opacity="0.28"/>
+  </g>
+</g>
+<rect x="0.5" y="0.5" width="879" height="249" rx="18" fill="none" stroke="#D7E2EA" stroke-opacity="0.14"/>
+<g transform="translate(58 63)">
+  <path d="M24 0H76V82a42 42 0 0 1-42 42H20L0 100H32a18 18 0 0 0 18-18V24H46Z" fill="#F4F7FA"/>
+  <path d="M88 0H114V48H134V22L156 0H160V124H134V74H114V102L92 124H88Z" fill="#3B82F6"/>
+</g>
+<g class="sobe"><text x="264" y="95" font-size="44" font-weight="700" fill="#D7E2EA" text-anchor="start" >Jhonathan Henrique</text></g>
+<g class="sobe"><text x="264" y="131" font-size="22" font-weight="600" fill="#3B82F6" text-anchor="start" >Engenheiro de Software</text></g>
+<rect class="traco" x="264" y="146" width="120" height="3" rx="1.5" fill="url(#linha)"/>
+<text x="264" y="178" font-size="17" font-weight="400" fill="#A3AFBD" text-anchor="start" >Apps Android, sites, automações e dados</text>
+<text class="mono" x="264" y="206" font-size="13.5" fill="#8B98A8"><tspan fill="#38BDF8">~</tspan> Guarabira (PB) · atendo o Brasil inteiro<tspan class="cursor" fill="#38BDF8"> ▍</tspan></text>
+</svg>

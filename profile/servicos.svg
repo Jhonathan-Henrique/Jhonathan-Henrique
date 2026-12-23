@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="224" viewBox="0 0 880 224" role="img" aria-labelledby="t">
+<title id="t">Apps Android: Nativos, em Kotlin e Jetpack Compose, com login, banco e painel de gestão. Sites e landing pages: Rápidos e responsivos, com animação e 3D quando o projeto pede. Automação e dados: Scripts em Python, integração com APIs e bancos SQL. Suporte e redes: Atendimento N1/N2, conectividade e estudo de fibra óptica.</title>
+<style>
+  text { font-family: 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace; }
+  
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs>
+  <linearGradient id="linha" x1="0" x2="1"><stop offset="0" stop-color="#1D4ED8"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+  <linearGradient id="numero" x1="0" x2="1"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="879" height="223" rx="14" fill="#10141C" stroke="#D7E2EA" stroke-opacity="0.14"/>
+<rect x="440" y="36" width="1" height="152" fill="#D7E2EA" fill-opacity="0.1"/><rect x="40" y="112" width="800" height="1" fill="#D7E2EA" fill-opacity="0.1"/>
+<g transform="translate(40 36)"><rect width="50" height="50" rx="12" fill="#1D4ED8" fill-opacity="0.14" stroke="#3B82F6" stroke-opacity="0.35"/><rect x="17" y="12" width="16" height="26" rx="3.5" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M23 33.5h4" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="108" y="54" font-size="18" font-weight="600" fill="#D7E2EA" text-anchor="start" >Apps Android</text>
+<text x="108" y="76" font-size="15" font-weight="400" fill="#8B98A8" text-anchor="start" >Nativos, em Kotlin e Jetpack Compose,</text><text x="108" y="96" font-size="15" font-weight="400" fill="#8B98A8" text-anchor="start" >com login, banco e painel de gestão.</text>
+<g transform="translate(464 36)"><rect width="50" height="50" rx="12" fill="#1D4ED8" fill-opacity="0.14" stroke="#3B82F6" stroke-opacity="0.35"/><rect x="12" y="14" width="26" height="21" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 20.5h26" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 25l-3 3l3 3M28 25l3 3l-3 3" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="532" y="54" font-size="18" font-weight="600" fill="#D7E2EA" text-anchor="start" >Sites e landing pages</text>
+<text x="532" y="76" font-size="15" font-weight="400" fill="#8B98A8" text-anchor="start" >Rápidos e responsivos, com animação e 3D</text><text x="532" y="96" font-size="15" font-weight="400" fill="#8B98A8" text-anchor="start" >quando o projeto pede.</text>
+<g transform="translate(40 128)"><rect width="50" height="50" rx="12" fill="#1D4ED8" fill-opacity="0.14" stroke="#3B82F6" stroke-opacity="0.35"/><path d="M13 36h24" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 32v-7M22 32v-12M28 32v-9M34 32v-16" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="108" y="146" font-size="18" font-weight="600" fill="#D7E2EA" text-anchor="start" >Automação e dados</text>
+<text x="108" y="168" font-size="15" font-weight="400" fill="#8B98A8" text-anchor="start" >Scripts em Python, integração com APIs e</text><text x="108" y="188" font-size="15" font-weight="400" fill="#8B98A8" text-anchor="start" >bancos SQL.</text>
+<g transform="translate(464 128)"><rect width="50" height="50" rx="12" fill="#1D4ED8" fill-opacity="0.14" stroke="#3B82F6" stroke-opacity="0.35"/><path d="M13 22a17 17 0 0 1 24 0M17 27a11 11 0 0 1 16 0M21 32a5.5 5.5 0 0 1 8 0" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="25" cy="36" r="1.6" fill="#38BDF8"/></g>
+<text x="532" y="146" font-size="18" font-weight="600" fill="#D7E2EA" text-anchor="start" >Suporte e redes</text>
+<text x="532" y="168" font-size="15" font-weight="400" fill="#8B98A8" text-anchor="start" >Atendimento N1/N2, conectividade e</text><text x="532" y="188" font-size="15" font-weight="400" fill="#8B98A8" text-anchor="start" >estudo de fibra óptica.</text>
+</svg>

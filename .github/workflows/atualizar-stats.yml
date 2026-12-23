@@ -7,31 +7,33 @@ on:
   push:
     branches: [main]
     paths:
-      - "scripts/update-stats.mjs"
-      - ".github/workflows/update-stats.yml"
+      - "scripts/**"
+      - ".github/workflows/atualizar-stats.yml"
 
 permissions:
-  contents: write # necessário para salvar os arquivos gerados em assets/
+  contents: write # necessário para salvar as artes geradas em profile/
 
 concurrency:
-  group: update-stats
+  group: atualizar-stats
   cancel-in-progress: false
 
 jobs:
-  update:
+  atualizar:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
 
-      - name: Gerar SVG e JSON
-        run: node scripts/update-stats.mjs
+      - name: Gerar as artes e as estatísticas
+        run: |
+          node scripts/gerar-artes.mjs
+          node scripts/atualizar-stats.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }} # criado pelo próprio GitHub
 
       - name: Salvar se houver mudança
         run: |
-          git add assets/stats.svg assets/stats.json
+          git add profile
           if git diff --cached --quiet; then
             echo "Nada mudou."
             exit 0

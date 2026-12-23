@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="54" viewBox="0 0 880 54" role="img" aria-labelledby="t">
+<title id="t">02 / O que eu faço</title>
+<style>
+  text { font-family: 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace; }
+  
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs>
+  <linearGradient id="linha" x1="0" x2="1"><stop offset="0" stop-color="#1D4ED8"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+  <linearGradient id="numero" x1="0" x2="1"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+</defs>
+<text class="mono" x="2" y="35" font-size="15" font-weight="400" fill="#3B82F6" text-anchor="start" >02 /</text>
+<text x="62" y="36" font-size="22" font-weight="600" fill="#D7E2EA" text-anchor="start" >O que eu faço</text>
+<rect x="236" y="28" width="642" height="1" fill="#D7E2EA" fill-opacity="0.14"/>
+<rect x="236" y="27.5" width="64" height="2" rx="1" fill="url(#linha)"/>
+</svg>

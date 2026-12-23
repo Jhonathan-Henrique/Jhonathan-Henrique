@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="170" viewBox="0 0 880 170" role="img" aria-labelledby="t">
+<title id="t">Linguagens mais usadas: Kotlin 53,6%, JavaScript 20,7%, HTML 9,7%, CSS 9,2%, TypeScript 4,0%, Python 0,8%, SCSS 0,6%, Outras 1,4%</title>
+<style>
+  text { font-family: 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace; }
+  
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs>
+  <linearGradient id="linha" x1="0" x2="1"><stop offset="0" stop-color="#1D4ED8"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+  <linearGradient id="numero" x1="0" x2="1"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="879" height="169" rx="14" fill="#10141C" stroke="#D7E2EA" stroke-opacity="0.14"/>
+<clipPath id="barra"><rect x="32" y="58" width="816" height="12" rx="6"/></clipPath>
+<text class="mono" x="32" y="40" font-size="13" fill="#6B7788"><tspan fill="#38BDF8">$</tspan> linguagens mais usadas</text>
+<g clip-path="url(#barra)"><rect x="32" y="58" width="430.1" height="12" fill="#3B82F6"><title>Kotlin: 53,6%</title></rect><rect x="464.1" y="58" width="166.2" height="12" fill="#0EA5A4"><title>JavaScript: 20,7%</title></rect><rect x="632.3" y="58" width="77.9" height="12" fill="#6366F1"><title>HTML: 9,7%</title></rect><rect x="712.2" y="58" width="73.7" height="12" fill="#0EA5E9"><title>CSS: 9,2%</title></rect><rect x="787.9" y="58" width="31.8" height="12" fill="#2F5FE0"><title>TypeScript: 4,0%</title></rect><rect x="821.7" y="58" width="6.1" height="12" fill="#2BA58B"><title>Python: 0,8%</title></rect><rect x="829.8" y="58" width="4.6" height="12" fill="#8579F2"><title>SCSS: 0,6%</title></rect><rect x="836.4" y="58" width="11.6" height="12" fill="#6B7788"><title>Outras: 1,4%</title></rect></g>
+<circle cx="37" cy="100" r="5" fill="#3B82F6"/><text x="50" y="105" font-size="14" fill="#D7E2EA">Kotlin<tspan class="mono" dx="8" font-size="12" fill="#8B98A8">53,6%</tspan></text>
+<circle cx="241" cy="100" r="5" fill="#0EA5A4"/><text x="254" y="105" font-size="14" fill="#D7E2EA">JavaScript<tspan class="mono" dx="8" font-size="12" fill="#8B98A8">20,7%</tspan></text>
+<circle cx="445" cy="100" r="5" fill="#6366F1"/><text x="458" y="105" font-size="14" fill="#D7E2EA">HTML<tspan class="mono" dx="8" font-size="12" fill="#8B98A8">9,7%</tspan></text>
+<circle cx="649" cy="100" r="5" fill="#0EA5E9"/><text x="662" y="105" font-size="14" fill="#D7E2EA">CSS<tspan class="mono" dx="8" font-size="12" fill="#8B98A8">9,2%</tspan></text>
+<circle cx="37" cy="130" r="5" fill="#2F5FE0"/><text x="50" y="135" font-size="14" fill="#D7E2EA">TypeScript<tspan class="mono" dx="8" font-size="12" fill="#8B98A8">4,0%</tspan></text>
+<circle cx="241" cy="130" r="5" fill="#2BA58B"/><text x="254" y="135" font-size="14" fill="#D7E2EA">Python<tspan class="mono" dx="8" font-size="12" fill="#8B98A8">0,8%</tspan></text>
+<circle cx="445" cy="130" r="5" fill="#8579F2"/><text x="458" y="135" font-size="14" fill="#D7E2EA">SCSS<tspan class="mono" dx="8" font-size="12" fill="#8B98A8">0,6%</tspan></text>
+<circle cx="649" cy="130" r="5" fill="#6B7788"/><text x="662" y="135" font-size="14" fill="#D7E2EA">Outras<tspan class="mono" dx="8" font-size="12" fill="#8B98A8">1,4%</tspan></text>
+</svg>
